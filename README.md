@@ -1,5 +1,5 @@
 # Onyx Tweaks
 
-Optimizador para Windows. Versión 0.9.0.
+Optimizador para Windows. Versión 0.9.1.
 
 [Descargar OnyxTweaks-Setup.exe](https://github.com/jerix11/onyx-tweaks-releases/raw/main/OnyxTweaks-Setup.exe)
